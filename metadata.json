@@ -1,0 +1,5 @@
+{
+  "name": "FREE TIER - FINAL VERSION - V1",
+  "description": "An application to animate real estate photographs into short, cinematic videos using AI. Users can upload photos, define settings like orientation, and generate smooth dolly shots. The app processes photos sequentially and provides downloadable MP4 files.",
+  "requestFramePermissions": []
+}
